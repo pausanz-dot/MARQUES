@@ -1,93 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Ex 2: arbre de DevAppMobile. Cada Persona porta DNI, NOM, EMAIL i TELEFON i la IA porta PID, NOM i RUNNING_TIME.
-     Les dades son inventades, no son de ningu real -->
+<!-- Ex 2: arbre DevAppMobile. Els @ del enunciat son atributs (id i lang) -->
 <DevAppMobile>
   <Front_end id="Dev1">
     <Mobile id="fe1">
       <Persona id="per1">
-        <DNI>12345678A</DNI>
-        <NOM>Marc Ferrer</NOM>
-        <EMAIL>marc.ferrer@devappmobile.cat</EMAIL>
-        <TELEFON>600111222</TELEFON>
+        <DNI>11111111A</DNI>
+        <NOM>Marc</NOM>
+        <EMAIL>marc@mail.com</EMAIL>
+        <TELEFON>600000001</TELEFON>
       </Persona>
     </Mobile>
     <Web id="fe2">
       <Persona id="per2">
-        <DNI>23456789B</DNI>
-        <NOM>Laia Puig</NOM>
-        <EMAIL>laia.puig@devappmobile.cat</EMAIL>
-        <TELEFON>600222333</TELEFON>
+        <DNI>22222222B</DNI>
+        <NOM>Laia</NOM>
+        <EMAIL>laia@mail.com</EMAIL>
+        <TELEFON>600000002</TELEFON>
       </Persona>
     </Web>
   </Front_end>
   <Back_end id="Dev2">
     <Java id="be1">
       <Persona id="per3">
-        <DNI>34567890C</DNI>
-        <NOM>Jordi Roca</NOM>
-        <EMAIL>jordi.roca@devappmobile.cat</EMAIL>
-        <TELEFON>600333444</TELEFON>
+        <DNI>33333333C</DNI>
+        <NOM>Jordi</NOM>
+        <EMAIL>jordi@mail.com</EMAIL>
+        <TELEFON>600000003</TELEFON>
       </Persona>
     </Java>
   </Back_end>
   <Data_base id="DB1">
     <Oracle id="db1">
       <Persona id="per4">
-        <DNI>45678901D</DNI>
-        <NOM>Anna Vidal</NOM>
-        <EMAIL>anna.vidal@devappmobile.cat</EMAIL>
-        <TELEFON>600444555</TELEFON>
+        <DNI>44444444D</DNI>
+        <NOM>Anna</NOM>
+        <EMAIL>anna@mail.com</EMAIL>
+        <TELEFON>600000004</TELEFON>
       </Persona>
     </Oracle>
     <FireBase id="db2">
       <Persona id="per5">
-        <DNI>56789012E</DNI>
-        <NOM>Pol Martí</NOM>
-        <EMAIL>pol.marti@devappmobile.cat</EMAIL>
-        <TELEFON>600555666</TELEFON>
+        <DNI>55555555E</DNI>
+        <NOM>Pol</NOM>
+        <EMAIL>pol@mail.com</EMAIL>
+        <TELEFON>600000005</TELEFON>
       </Persona>
     </FireBase>
   </Data_base>
   <Maintenance id="Adm1">
     <PC_team id="m1">
       <IA id="ia1">
-        <PID>4821</PID>
-        <NOM>MantenimentBot</NOM>
-        <RUNNING_TIME>72h 15min</RUNNING_TIME>
+        <PID>1234</PID>
+        <NOM>Bot</NOM>
+        <RUNNING_TIME>10h</RUNNING_TIME>
       </IA>
       <Persona id="per6" lang="en">
-        <DNI>67890123F</DNI>
-        <NOM>John Smith</NOM>
-        <EMAIL>john.smith@devappmobile.cat</EMAIL>
-        <TELEFON>600666777</TELEFON>
+        <DNI>66666666F</DNI>
+        <NOM>John</NOM>
+        <EMAIL>john@mail.com</EMAIL>
+        <TELEFON>600000006</TELEFON>
       </Persona>
     </PC_team>
   </Maintenance>
   <Administration id="Office1">
     <Legal_team id="a1">
       <Persona id="per7">
-        <DNI>78901234G</DNI>
-        <NOM>Núria Soler</NOM>
-        <EMAIL>nuria.soler@devappmobile.cat</EMAIL>
-        <TELEFON>600777888</TELEFON>
+        <DNI>77777777G</DNI>
+        <NOM>Nuria</NOM>
+        <EMAIL>nuria@mail.com</EMAIL>
+        <TELEFON>600000007</TELEFON>
       </Persona>
     </Legal_team>
   </Administration>
   <Commerce id="Office2">
     <Internal id="c1">
       <Persona id="per8" lang="en">
-        <DNI>89012345H</DNI>
-        <NOM>Emma Brown</NOM>
-        <EMAIL>emma.brown@devappmobile.cat</EMAIL>
-        <TELEFON>600888999</TELEFON>
+        <DNI>88888888H</DNI>
+        <NOM>Emma</NOM>
+        <EMAIL>emma@mail.com</EMAIL>
+        <TELEFON>600000008</TELEFON>
       </Persona>
     </Internal>
     <External id="c2">
       <Persona id="per9">
-        <DNI>90123456J</DNI>
-        <NOM>Sergi Pons</NOM>
-        <EMAIL>sergi.pons@devappmobile.cat</EMAIL>
-        <TELEFON>600999000</TELEFON>
+        <DNI>99999999J</DNI>
+        <NOM>Sergi</NOM>
+        <EMAIL>sergi@mail.com</EMAIL>
+        <TELEFON>600000009</TELEFON>
       </Persona>
     </External>
   </Commerce>
