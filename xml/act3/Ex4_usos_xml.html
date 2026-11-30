@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Ex 4 - Usos de l'XML</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 0 15px; line-height: 1.5; }
+  h1 { color: #1f4e9c; }
+  h2 { color: #2a6fd6; border-bottom: 1px solid #ccc; }
+  pre { background: #1e2533; color: #e6e6e6; padding: 10px; border-radius: 5px; overflow-x: auto; }
+  .q { font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>4.- Usos de l'XML</h1>
+<p>He buscat tres usos diferents del XML. Per cada un poso per a que serveix, quina tecnologia podria substituir i amb quina aplicacio es fa servir.</p>
+
+<h2>1. Fitxers de configuracio</h2>
+<p><span class="q">Proposit:</span> molts programes guarden la seva configuracio en XML perque es facil de llegir tant per persones com pel programa, i es pot validar que no hi hagi errors abans de arrencar.</p>
+<p><span class="q">Que substitueix:</span> els fitxers .ini o .conf de text pla de tota la vida, que no tenen estructura jerarquica ni es poden validar.</p>
+<p><span class="q">Aplicacio:</span> per exemple Maven a Java fa servir el <code>pom.xml</code> per dir quines llibreries necesita el projecte. Tambe Android fa servir el <code>AndroidManifest.xml</code>.</p>
+<pre>&lt;dependency&gt;
+  &lt;groupId&gt;junit&lt;/groupId&gt;
+  &lt;artifactId&gt;junit&lt;/artifactId&gt;
+  &lt;version&gt;4.13.2&lt;/version&gt;
+&lt;/dependency&gt;</pre>
+
+<h2>2. Documents ofimatics (Office Open XML / ODF)</h2>
+<p><span class="q">Proposit:</span> els documents de Word (.docx) i de LibreOffice (.odt) per dins son un zip ple de fitxers XML que guarden el text, els estils, les imatges... Aixi el format es obert i altres programes el poden llegir.</p>
+<p><span class="q">Que substitueix:</span> els formats binaris antics com el .doc de Word, que eren tancats i nomes els entenia be el programa que els feia.</p>
+<p><span class="q">Aplicacio:</span> Microsoft Word, LibreOffice Writer o Google Docs quan exportes. Si canvies .docx per .zip i el descomprimeixes veus el <code>document.xml</code> a dins.</p>
+
+<h2>3. Feeds RSS per noticies i podcasts</h2>
+<p><span class="q">Proposit:</span> RSS es un format XML que fan servir les webs per publicar les ultimes noticies o capitols. Un lector RSS el descarrega cada x temps i t'avisa quan hi ha coses noves sense haver d'entrar a la web.</p>
+<p><span class="q">Que substitueix:</span> substitueix haver d'anar mirant les webs una per una o rebre butlletins per correu electronic.</p>
+<p><span class="q">Aplicacio:</span> lectors com Feedly o Thunderbird, i les apps de podcasts com Spotify o Apple Podcasts que llegeixen el feed per treure els capitols.</p>
+<pre>&lt;rss version="2.0"&gt;
+  &lt;channel&gt;
+    &lt;title&gt;Noticies Institut&lt;/title&gt;
+    &lt;item&gt;
+      &lt;title&gt;Comensa el segon trimestre&lt;/title&gt;
+      &lt;link&gt;https://www.example.org/noticia1&lt;/link&gt;
+    &lt;/item&gt;
+  &lt;/channel&gt;
+&lt;/rss&gt;</pre>
+</body>
+</html>

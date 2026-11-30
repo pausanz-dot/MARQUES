@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ex 1f: tot correcte, els guions als noms de les etiquetes si que es poden fer servir (el que no es pot es comensar per guio o numero). La ñ de España va be perque el document es UTF-8 -->
+<mundials-de-futbol>
+  <mundial>
+    <pais>España</pais>
+    <any>1982</any>
+  </mundial>
+</mundials-de-futbol>

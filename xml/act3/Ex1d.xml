@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ex 1d: el nom de la etiqueta arrel tenia un espai (geografia mundial) i aixo no es pot, el xml es pensa que mundial es un atribut sense valor. L'he canviat per geografia_mundial -->
+<geografia_mundial>
+  <paisos>
+    <pais>Irlanda</pais>
+    <continent>Europa</continent>
+    <capital>Dublin</capital>
+  </paisos>
+</geografia_mundial>

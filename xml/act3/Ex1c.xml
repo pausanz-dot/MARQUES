@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ex 1c: dos errors. 1) <Titol> s'obre amb majuscula i es tanca </titol> en minuscula, xml disitngeix majuscules aixi que l'he posat tot en minuscula.
+     2) <http://> no es un nom d'etiqueta valid perque porta : i / , he fet una etiqueta nova que es diu <web> i la url va a dins -->
+<text>
+  <titol>XML exercicis diversos</titol>
+  <paràgraf>El defineix com crear llenguatges de marques.</paràgraf>
+  <abreviatura>XML</abreviatura>
+  <paràgraf>Les marques s'afegeixen a un document de text per afegir informació.</paràgraf>
+  <web>http://www.example.org</web>
+</text>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Ex 3 - Llenguatges de marques</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 0 15px; line-height: 1.5; }
+  h1 { color: #1f4e9c; }
+  h2 { color: #2a6fd6; border-bottom: 1px solid #ccc; }
+  pre { background: #1e2533; color: #e6e6e6; padding: 10px; border-radius: 5px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>3.- Llenguatges de marques</h1>
+<p>Aqui poso una mica de info de cada llenguatge que demanava l'exercici, per a que serveix i un exemple petit de com es fa servir.</p>
+
+<h2>TeX i LaTeX</h2>
+<p>TeX el va fer Donald Knuth als anys 70 per escriure documents amb formules matematiques que quedesin be. LaTeX es com una capa per sobre de TeX que fa que sigui mes facil de fer servir, perque ja porta comandes per fer titols, seccions, etc. S'utilitza molt a la universitat per fer treballs, articles cientifics i tesis, sobretot si hi ha moltes formules.</p>
+<pre>\documentclass{article}
+\begin{document}
+\section{Hola}
+Aixo es una formula: $E = mc^2$
+\end{document}</pre>
+
+<h2>RTF</h2>
+<p>RTF vol dir Rich Text Format i el va crear Microsoft. Serveix per guardar text amb format (negreta, cursiva, colors...) i que el puguis obrir amb qualsevol procesador de textos, tipo Word, WordPad o LibreOffice. Les marques van amb una barra invertida i claus.</p>
+<pre>{\rtf1\ansi
+Aixo es text normal i {\b aixo en negreta}.
+\par
+}</pre>
+
+<h2>SGML</h2>
+<p>SGML (Standard Generalized Markup Language) es un estandard ISO dels 80 i basicament es el "pare" de HTML i XML. No es un llenguatge per fer documents directament sino que serveix per definir altres llenguatges de marques, amb un DTD. Es feia servir molt en documentacio tecnica gran, tipo manuals d'avions o del govern.</p>
+<pre>&lt;!DOCTYPE nota [
+  &lt;!ELEMENT nota - - (titol, cos)&gt;
+]&gt;
+&lt;nota&gt;
+  &lt;titol&gt;Recordatori
+  &lt;cos&gt;Entregar la practica divendres
+&lt;/nota&gt;</pre>
+
+<h2>PostScript</h2>
+<p>PostScript es d'Adobe i en realitat es un llenguatge de programacio per descriure pagines, sobretot per les impresores. Li dius on posar cada linea, lletra o imatge i la impresora ho dibuixa. Es el que hi havia abans del PDF i el PDF ve d'ell.</p>
+<pre>%!PS
+/Helvetica findfont 20 scalefont setfont
+100 700 moveto
+(Hola mon) show
+showpage</pre>
+
+<h2>HTML</h2>
+<p>HTML es el llenguatge de les pagines web. Les etiquetes diuen al navegador que es cada cosa (un titol, un paragraf, un enllaç, una imatge...). No serveix per guardar dades sino per mostrar el contingut, i les etiquetes ja estan definides, no te les pots inventar.</p>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;body&gt;
+    &lt;h1&gt;La meva web&lt;/h1&gt;
+    &lt;p&gt;Hola, soc un paragraf&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+
+<h2>XML</h2>
+<p>XML (eXtensible Markup Language) serveix per guardar i intercanviar dades d'una manera estructurada. La diferencia amb HTML es que aqui les etiquetes te les inventes tu segons la informacio que vols guardar. Ha d'estar ben format (una arrel, tot tancat, majuscules igual...) i es pot validar amb DTD o XML Schema.</p>
+<pre>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alumne&gt;
+  &lt;nom&gt;Pau&lt;/nom&gt;
+  &lt;curs&gt;ASIX1&lt;/curs&gt;
+&lt;/alumne&gt;</pre>
+</body>
+</html>

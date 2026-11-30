@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ex 1a: aquest ja estava be, totes les etiquetes s'obren i es tanquen igual i nomes hi ha un element arrel. Lo he pasat pel validador i surt ben format -->
+<esportistes>
+  <esportista>
+    <esport>Atletisme</esport>
+    <nom>Jesse Owens</nom>
+  </esportista>
+  <esportista>
+    <esport>Natació</esport>
+    <nom>Mark Spitz</nom>
+  </esportista>
+</esportistes>

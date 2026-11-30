@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ex 1g: <velocitat maxima> tenia un espai al nom, igual que al d. L'he posat velocitat_maxima.
+     Dels caracters especials: km/h no dona problemes, la / dins del text es pot posar. Els que s'han d'escapar son < i & (amb &lt; i &amp;) i dins d'atributs les cometes, aqui no n'hi ha cap -->
+<mitjansDeTransport>
+  <bicicleta>
+    <velocitat>100km/h</velocitat>
+  </bicicleta>
+  <patinet>
+    <velocitat_maxima>50 km/h</velocitat_maxima>
+  </patinet>
+</mitjansDeTransport>
