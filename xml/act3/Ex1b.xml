@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Ex 1b: el error era <autor /> barto </autor>, la etiqueta autor estava tancada (buida) i despres hi havia un tancament que no tenia obertura. L'he deixat com <autor>barto</autor> i ja esta -->
 <pelucules>
   <peli>
     <titol>Amb faldes i a lo loco</titol>

@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <title>Ex 3 - Llenguatges de marques</title>
-<style>
-  body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 0 15px; line-height: 1.5; }
-  h1 { color: #1f4e9c; }
-  h2 { color: #2a6fd6; border-bottom: 1px solid #ccc; }
-  pre { background: #1e2533; color: #e6e6e6; padding: 10px; border-radius: 5px; overflow-x: auto; }
-</style>
+<link rel="stylesheet" href="estils.css">
 </head>
 <body>
+<nav>
+  <a href="Ex3_llenguatges.html">Ex 3 - Llenguatges de marques</a>
+  <a href="Ex4_usos_xml.html">Ex 4 - Usos de l'XML</a>
+</nav>
 <h1>3.- Llenguatges de marques</h1>
 <p>Aqui poso una mica de info de cada llenguatge que demanava l'exercici, per a que serveix i un exemple petit de com es fa servir.</p>
 
@@ -33,10 +32,12 @@ Aixo es text normal i {\b aixo en negreta}.
 <p>SGML (Standard Generalized Markup Language) es un estandard ISO dels 80 i basicament es el "pare" de HTML i XML. No es un llenguatge per fer documents directament sino que serveix per definir altres llenguatges de marques, amb un DTD. Es feia servir molt en documentacio tecnica gran, tipo manuals d'avions o del govern.</p>
 <pre>&lt;!DOCTYPE nota [
   &lt;!ELEMENT nota - - (titol, cos)&gt;
+  &lt;!ELEMENT titol - - (#PCDATA)&gt;
+  &lt;!ELEMENT cos - - (#PCDATA)&gt;
 ]&gt;
 &lt;nota&gt;
-  &lt;titol&gt;Recordatori
-  &lt;cos&gt;Entregar la practica divendres
+  &lt;titol&gt;Recordatori&lt;/titol&gt;
+  &lt;cos&gt;Entregar la practica divendres&lt;/cos&gt;
 &lt;/nota&gt;</pre>
 
 <h2>PostScript</h2>

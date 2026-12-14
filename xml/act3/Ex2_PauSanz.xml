@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Ex 2: arbre DevAppMobile. Els @ del enunciat son atributs (id i lang) -->
 <DevAppMobile>
   <Front_end id="Dev1">
     <Mobile id="fe1">

@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 0 15px;
+  line-height: 1.5;
+  color: #222;
+}
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin-right: 15px;
+  color: #1f4e9c;
+}
+
+h1 {
+  color: #1f4e9c;
+}
+
+h2 {
+  color: #2a6fd6;
+  border-bottom: 1px solid #ccc;
+}
+
+pre {
+  background: #1e2533;
+  color: #e6e6e6;
+  padding: 10px;
+  border-radius: 5px;
+  overflow-x: auto;
+}
+
+.q {
+  font-weight: bold;
+}

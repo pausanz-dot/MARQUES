@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Ex 1e: aquest tambe esta ben format, totes les etiquetes de programa i llicencia estan ben tancades i en ordre. Comprobat al navegador i no dona error -->
 <programes>
   <programa>
     <nom>Firefox</nom>
